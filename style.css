@@ -26,7 +26,7 @@
 }
 
 #page{
-  margin: 88px 80px;
+  margin: 80px 80px 40px 80px;
   box-sizing: border-box;
 }
 
@@ -125,14 +125,33 @@ ul li::marker {
   color: var(--text-secundary);
 }
 
+#parque-yongdusan-temple li:nth-child(1){
+  color: var(--accent-purple);
+  font-weight: bold;
+}
+
+#parque-yongdusan-temple li:nth-child(2){
+  color: var(--accent-pink);
+  font-weight: bold;
+}
+
+#parque-yongdusan-temple li:nth-child(3){
+  color: var(--accent-orange);
+  font-weight: bold;
+}
+
 .description{
   text-align: center;
 }
 
 footer{
   text-align: center;
+  margin-bottom: 40px;
 }
 
 footer img{
+  width: 16px;
+  height: 16px;
+  margin: 0 4px;
   vertical-align: middle;
 }
